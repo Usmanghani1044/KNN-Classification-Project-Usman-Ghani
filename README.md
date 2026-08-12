@@ -1,5 +1,5 @@
 # Data Classification Using AI (Project 2)
-**Author:** Usman Ghani  
+**Author:** Muhammad Usman Ghani  
 **Powered by:** DecodeLabs
 
 ## Overview
